@@ -13,3 +13,5 @@ Thumbs.db
 
 # Secrets (never upload passwords or API keys)
 .env
+
+buildathon/
